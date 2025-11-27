@@ -25,3 +25,4 @@
 2. Замените `YOUR_BOT_TOKEN` в `main.py` на ваш токен от BotFather
 3. Запустите LM Studio и загрузите модель
 4. Запустите бота: `python main.py`
+5. Откройте Telegram и найдите <a href="https://t.me/MMCS_NLP_lab_bot">бота</a> @MMCS_NLP_lab_bot
